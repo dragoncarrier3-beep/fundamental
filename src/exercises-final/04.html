@@ -6,14 +6,15 @@
   <script src="../react-dom.development.js"></script>
   <script src="../babel.js"></script>
   <script type="text/babel">
-    // This is a custom component!
-    function Message({children}) {
+    // NOTE: this is NOT being used as a component. We're not quite there yet.
+    function message({children}) {
       return <div className="message">{children}</div>
     }
+
     const element = (
       <div className="container">
-        <Message>Hello World</Message>
-        <Message>Goodbye World</Message>
+        {message({children: 'Hello World'})}
+        {message({children: 'Goodbye World'})}
       </div>
     )
 
