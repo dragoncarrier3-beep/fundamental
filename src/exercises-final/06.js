@@ -5,13 +5,15 @@ import React from 'react'
 function UsernameForm({onSubmitUsername}) {
   function handleSubmit(event) {
     event.preventDefault()
-    onSubmitUsername(event.target.elements.username.value)
+    onSubmitUsername(event.target.elements.usernameInput.value)
   }
 
   return (
     <form onSubmit={handleSubmit}>
-      <label htmlFor="name-input">Username:</label>
-      <input id="name-input" type="text" name="username" />
+      <div>
+        <label htmlFor="usernameInput">Username:</label>
+        <input id="usernameInput" type="text" />
+      </div>
       <button type="submit">Submit</button>
     </form>
   )
