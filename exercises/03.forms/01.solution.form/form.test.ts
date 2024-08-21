@@ -3,9 +3,13 @@ const { screen } = dtl
 
 import './index.tsx'
 
-await testStep('Form is rendered', () =>
-	dtl.waitFor(() => document.querySelector('form')),
-)
+await testStep('Form is rendered', () => {
+	return dtl.waitFor(() => {
+		const form = document.querySelector('form')
+		expect(form).toBeInTheDocument()
+		return form
+	})
+})
 
 await testStep('Username input is rendered', async () => {
 	const usernameInput = await screen.findByLabelText(/username/i)
