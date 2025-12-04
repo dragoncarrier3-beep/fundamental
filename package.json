@@ -2,7 +2,7 @@
   "name": "react-fundamentals",
   "private": true,
   "epicshop": {
-    "title": "React Fundamentals ⚛",
+    "title": "React Fundamentals \u269b",
     "githubRoot": "https://github.com/epicweb-dev/react-fundamentals/blob/main",
     "subtitle": "Learn the foundational concepts necessary for building React applications and libraries",
     "stackBlitzConfig": {
@@ -24,7 +24,7 @@
     "instructor": {
       "name": "Kent C. Dodds",
       "avatar": "/images/instructor.png",
-      "𝕏": "kentcdodds"
+      "\ud835\udd4f": "kentcdodds"
     }
   },
   "type": "module",
@@ -34,8 +34,8 @@
   "prettier": "@epic-web/config/prettier",
   "scripts": {
     "postinstall": "cd ./epicshop && npm install",
-    "start": "npx --prefix ./epicshop epicshop start",
-    "dev": "npx --prefix ./epicshop epicshop start",
+    "start": "node init && npx --prefix ./epicshop epicshop start",
+    "dev": "node init && npx --prefix ./epicshop epicshop start",
     "setup": "node ./epicshop/setup.js",
     "setup:custom": "node ./epicshop/setup-custom.js",
     "lint": "eslint .",
@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@epic-web/config": "^1.21.3",
-    "@epic-web/workshop-utils": "^6.41.3",
+    "@epic-web/workshop-utils": "^6.43.0",
     "@testing-library/user-event": "^14.6.1",
     "@types/react": "^19.2.6",
     "@types/react-dom": "^19.2.3",
